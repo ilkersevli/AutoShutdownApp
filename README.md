@@ -3,6 +3,7 @@
 **AutoShutdownApp** is a lightweight Windows Forms desktop utility built with **C#** targeting **.NET Framework 4.6.1** for scheduling automated system power actions, session controls, and an audible alarm countdown.
 
 ---
+<img width="396" height="626" alt="image" src="https://github.com/user-attachments/assets/9b41e66a-c2d1-4e76-9411-8856ea6cd8f0" />
 
 ## Key Features
 
@@ -40,5 +41,4 @@ AutoShutdownApp/
         ├── Resources.Designer.cs
         ├── Settings.settings
         └── Settings.Designer.cs
-<img width="396" height="626" alt="image" src="https://github.com/user-attachments/assets/5732a7fd-b661-4309-953d-986c7472c98a" />
 
